@@ -92,18 +92,6 @@ const mehul = {
 
 ---
 
-### 🌱 Open source
-
-Contributing to [**pqc-migration-skill**](https://github.com/sujalmallick/pqc-migration-skill), an AI-agent skill that audits codebases for quantum-vulnerable cryptography:
-
-| PR | What it does | Status |
-| :--- | :--- | :--- |
-| [#314](https://github.com/sujalmallick/pqc-migration-skill/pull/314) | Make `--json` and `--json-out` emit the identical payload | ![](https://img.shields.io/github/pulls/detail/state/sujalmallick/pqc-migration-skill/314?style=flat-square&label=) |
-| [#315](https://github.com/sujalmallick/pqc-migration-skill/pull/315) | Flag nginx `ssl_dhparam` (classical DHE key exchange) | ![](https://img.shields.io/github/pulls/detail/state/sujalmallick/pqc-migration-skill/315?style=flat-square&label=) |
-| [#316](https://github.com/sujalmallick/pqc-migration-skill/pull/316) | Flag .NET `ECDiffieHellmanCng` / `ECDiffieHellmanOpenSsl` | ![](https://img.shields.io/github/pulls/detail/state/sujalmallick/pqc-migration-skill/316?style=flat-square&label=) |
-
----
-
 ### 🧰 Tools I reach for
 
 <p align="center">
