@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Mehul Kaushik</title>
+  <desc id="desc">while (true) { learn(); build(); ship(); }: building things end to end, mostly at hackathons, then finishing them after.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/>
+      <stop offset="1" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#34d399"/>
+      <stop offset="1" stop-color="#38bdf8"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#1f2937" stroke-width="1"/>
+    </pattern>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, "JetBrains Mono", Menlo, Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; }
+      .kw { fill: #c084fc; } .fn { fill: #34d399; } .pn { fill: #94a3b8; } .cm { fill: #64748b; }
+      .cursor { animation: blink 1.1s steps(1) infinite; }
+      @keyframes blink { 50% { opacity: 0; } }
+      .orbit { transform-origin: 1010px 150px; animation: spin 14s linear infinite; }
+      .orbit2 { transform-origin: 1010px 150px; animation: spin 22s linear infinite reverse; }
+      @keyframes spin { to { transform: rotate(360deg); } }
+      @media (prefers-reduced-motion: reduce) { .cursor, .orbit, .orbit2 { animation: none; } }
+    </style>
+  </defs>
+
+  <rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="18" fill="url(#grid)" opacity="0.55"/>
+
+  <!-- left: name + loop -->
+  <text x="72" y="92" class="mono cm" font-size="18">// endless pursuit &gt; knowledge of all</text>
+  <text x="70" y="160" class="sans" font-size="64" font-weight="800" fill="#f8fafc" letter-spacing="-1">Mehul Kaushik</text>
+  <rect x="72" y="178" width="132" height="5" rx="2.5" fill="url(#accent)"/>
+
+  <text x="72" y="232" class="mono" font-size="24">
+    <tspan class="kw">while</tspan><tspan class="pn"> (</tspan><tspan class="kw">true</tspan><tspan class="pn">) { </tspan><tspan class="fn">learn</tspan><tspan class="pn">(); </tspan><tspan class="fn">build</tspan><tspan class="pn">(); </tspan><tspan class="fn">ship</tspan><tspan class="pn">(); }</tspan>
+  </text>
+  <rect x="690" y="212" width="13" height="26" fill="#34d399" class="cursor"/>
+
+  <!-- right: orbit motif (an endless loop) -->
+  <circle cx="1010" cy="150" r="92" fill="none" stroke="#1e293b" stroke-width="2"/>
+  <circle cx="1010" cy="150" r="58" fill="none" stroke="#1e293b" stroke-width="2" stroke-dasharray="4 8"/>
+  <g class="orbit">
+    <circle cx="1102" cy="150" r="7" fill="#34d399"/>
+    <circle cx="918" cy="150" r="4" fill="#38bdf8" opacity="0.8"/>
+  </g>
+  <g class="orbit2">
+    <circle cx="1010" cy="92" r="5" fill="#c084fc"/>
+  </g>
+  <text x="1010" y="164" text-anchor="middle" class="mono" font-size="44" font-weight="700" fill="url(#accent)">∞</text>
+</svg>
