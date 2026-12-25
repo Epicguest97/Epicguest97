@@ -18,7 +18,6 @@ I build things end to end: a backend in Go, an iOS app, an LLM agent, a smart co
 const mehul = {
   builds:   ["full-stack web apps", "LLM agents & RAG", "Go systems tools", "iOS apps"],
   likes:    ["hackathons", "security", "making data honest about its uncertainty"],
-  now:      "contributing to open source (post-quantum crypto tooling)",
   motto:    "endless pursuit > knowledge of all",
 };
 ```
